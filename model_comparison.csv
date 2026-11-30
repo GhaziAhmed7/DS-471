@@ -1,0 +1,4 @@
+Model,Accuracy,Precision (M),Recall (M),F1 (M),ROC-AUC,False negatives
+Logistic Regression,0.9883720930232558,1.0,0.96875,0.9841269841269841,1.0,1
+Random Forest,0.9767441860465116,1.0,0.9375,0.967741935483871,0.9976851851851852,2
+Neural Network,1.0,1.0,1.0,1.0,1.0,0
